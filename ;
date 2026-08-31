@@ -1,0 +1,8 @@
+git add .
+git commit -m "Merge GitHub repository"
+git push -u origin mainMerge branch 'main' of https://github.com/ghanshyam1994/Next.js-E-Commerce-System
+# Please enter a commit message to explain why this merge is necessary,
+# especially if it merges an updated upstream into a topic branch.
+#
+# Lines starting with '#' will be ignored, and an empty message aborts
+# the commit.

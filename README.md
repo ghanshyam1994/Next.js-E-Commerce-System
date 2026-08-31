@@ -577,27 +577,27 @@ For example:
 
 ## Home Page
 
-![Home Page](docs/screenshots/home.png)
+![Home Page](docs/screenshots/screenshot_20260831_182000.png)
 
 ## Shop
 
-![Shop](docs/screenshots/shop.png)
+![Shop](docs/screenshots/screenshot_20260831_182000.png)
 
 ## Product Details
 
-![Product Details](docs/screenshots/product-details.png)
+![Product Details](docs/screenshots/screenshot_20260831_181946.png)
 
 ## Checkout
 
-![Checkout](docs/screenshots/checkout.png)
+![Checkout](docs/screenshots/screenshot_20260831_181927.png)
 
 ## Customer Orders
 
-![Customer Orders](docs/screenshots/account-orders.png)
+![Customer Orders](docs/screenshots/screenshot_20260831_181941.png)
 
 ## Admin Orders
 
-![Admin Orders](docs/screenshots/admin-orders.png)
+![Admin Orders](docs/screenshots/screenshot_20260831_181922.png)
 
 ---
 
